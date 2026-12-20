@@ -1,4 +1,352 @@
 #EXTM3U
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-10超清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-10-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtErwM4PQmmUbDAbEG18NJ7ON4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-11高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-11-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEglwOR0THVROxuCQpsWEgp14LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-12高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-12-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEvskw9SxptiBzf0Vc8ipYKN4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-13超清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-13-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEkjL6a8QWp3FPxxMdEg8%2F3R4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-14高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-14-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEo3RDHuXMRWK8VyFam4v%2FtV4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-15高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-15-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEr2cMh1na7Xi9YCb22Tii5B4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-16高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-16-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEj7L5TMaaLEN8QSSnoeVsO94LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-17高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-17-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEvZuARt3SsS1lp07gslq8B54LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-1高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-1-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEkAFVn1RP2d2uoo%2Foo97iAsu0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-2高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-2-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjLjmqq5VFTNlTRTIYZuPFEu0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-3高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-3-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEgPYh7UYWZPIIdnB%2FiAqXWou0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-4高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-4-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEoaYUhARSOAZvaB4bPLfRG0u0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-5高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-5-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEozMH5mDAJP6SltbUTv3nN8u0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-6高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-6-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEuwxwaoCGJY2cCtI9leQXrQu0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-7高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-7-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEo%2FnZmofd%2BrCFtc8Q50vu3Au0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-8高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-8-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEsFjysg6lHm9n5%2FvwbWNDQ0u0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-9
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-9-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtElGagliwFIk%2BluGBbGdVUbc02fQ712gaPW1S8iZfrxPb&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV2财经频道
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-2-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEgwqdXJuN6bi6tfgWhbeDhs04ctvOE2aPjA%2F%2B%2BXXw1nH&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV5+高清
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-5PLUS-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEp4x3ZVhpAE%2BHYVoOre4TusAXe%2BeZvUgolzXkq%2By75Rg&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CETV-1
+http://122.96.52.98:8006/JS_CUCC/G_CETV-1.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEv1o35%2BVkhqZg4WpI44LgYQLxkknW%2BHqbwwyg1PzUQok&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CETV-2
+http://122.96.52.98:8006/JS_CUCC/G_CETV-2.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEgWtscwZsLIeCX4lNPPVSa8LxkknW%2BHqbwwyg1PzUQok&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CETV-3
+http://122.96.52.98:8006/JS_CUCC/G_CETV-3.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEtKB43Jj647OcHilv0oxiEALxkknW%2BHqbwwyg1PzUQok&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CETV-4
+http://122.96.52.98:8006/JS_CUCC/G_CETV-4.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEiByI341AZF720jOgKAMqfALxkknW%2BHqbwwyg1PzUQok&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",CGTN新闻
+http://122.96.52.98:8006/JS_CUCC/G_CCTV-NEWS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEq%2FOFGGWwmuEqZCpNU2lpMI02fQ712gaPW1S8iZfrxPb&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",东南卫视
+http://122.96.52.98:8006/JS_CUCC/DNWS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEkRSpILeftJgnbffVmtM%2B%2F%2Bh6T6Tk%2FxC%2FR7C%2FVai0Y0n&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",东方卫视高清
+http://122.96.52.98:8006/JS_CUCC/DFWS-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEi8DhBjIbitRWnzDWibuAPGb81ufElMrCkVylhMcfT%2BR&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",云南卫视
+http://122.96.52.98:8006/JS_CUCC/G_YUNNAN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEulJCh%2BGH2so9fYg69UqP3yx4woq%2BKfxLKpgAY1SY7bF&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",优漫卡通
+http://122.96.52.98:8006/JS_CUCC/G_YOUMAN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEoaYG6bplRDRKBOwZRNifGgYUAl3uT6KyhhyA3GPqkYe&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",兵团卫视
+http://122.96.52.98:8006/JS_CUCC/G_BINGTUAN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEoU5XufNOd%2FprEwiDApHRL0QaHAEACuZbe%2FR8zzHoaHM&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",内蒙古卫视
+http://122.96.52.98:8006/JS_CUCC/G_NEIMENGGU.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEqOL8nNQ1S%2B6DijQQvjgUFFCUQh9FunMYS5q3FNcKI%2FK&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",农林卫视
+http://122.96.52.98:8006/JS_CUCC/G_NONGLIN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEt21yETOwT7WedB5bCb%2F85GxTZEnSNJCJ6fNvBQEArTZ&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",北京卫视高清
+http://122.96.52.98:8006/JS_CUCC/G_BEIJING-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEt6ptYCV0fCKRLa0se%2BHo4x4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",南京十八·生活
+http://122.96.52.98:8006/JS_CUCC/G_NJSB.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEqlM1l%2BeoFKI8wnHz%2FUgbsbEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",南京少儿
+http://122.96.52.98:8006/JS_CUCC/G_NJSE.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtErV9ZZLHPB2iNJDmdQ9xIhzEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",南京影视
+http://122.96.52.98:8006/JS_CUCC/G_NJYS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEryOYppBCaGCbwBoicbAMYfEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",南京教科
+http://122.96.52.98:8006/JS_CUCC/G_NJJK.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEiGqx7T0gmg2iKRDXWqfssbEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",南京文旅记录
+http://122.96.52.98:8006/JS_CUCC/G_NJYL.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjFqfQRndUrBSsUh%2BqRc5aPEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",南京新闻综合
+http://122.96.52.98:8006/JS_CUCC/G_NJXW.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEoMjcH0bdretQeGgwOgFK%2FnEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",卡酷少儿
+http://122.96.52.98:8006/JS_CUCC/G_KAKU.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEvCRWHH5zs7t0tvZkMZOkqLEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",厦门卫视
+http://122.96.52.98:8006/JS_CUCC/G_XIAMEN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEqpfNU%2Bas2DIpy9699kPhPmx4woq%2BKfxLKpgAY1SY7bF&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",吉林卫视
+http://122.96.52.98:8006/JS_CUCC/G_JILIN-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEnDt6k2ZFaQXrJv8xAOVlscQaHAEACuZbe%2FR8zzHoaHM&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",嘉佳卡通
+http://122.96.52.98:8006/JS_CUCC/G_JIAJIA.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjeasMvBuKP6GPZxFFWsFH4YUAl3uT6KyhhyA3GPqkYe&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",四川卫视高清
+http://122.96.52.98:8006/JS_CUCC/G_SICHUAN-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEn7XS3iuqo%2FInP87aBoeBPlRh8qf%2BgGyioJpkBVK226g&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",大湾区卫视
+http://122.96.52.98:8006/JS_CUCC/G_NANFANG.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEnrADI1KfDcYhI8IZ2lK6GuxTZEnSNJCJ6fNvBQEArTZ&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",天津卫视高清
+http://122.96.52.98:8006/JS_CUCC/G_TIANJIN-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEj0L6Dg1hhqIlpu3cjkIsD94LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",好享购物
+http://122.96.52.98:8006/JS_CUCC/G_HAOXIANG.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEoaZ3RBb4IpVIYdSjn1GrfxYXTUjY6TEKXN37EwEhDWj&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",宁夏卫视
+http://122.96.52.98:8006/JS_CUCC/G_NINGXIA.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEmJE4sSDPIaupwOnmeI8tXyxTZEnSNJCJ6fNvBQEArTZ&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",安多卫视
+http://122.96.52.98:8006/JS_CUCC/G_ANDUO.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEif3TMfb22ZNEVeWYwgICJsT9hE%2Bnnruxo632KOPBAHY&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",安徽卫视高清
+http://122.96.52.98:8006/JS_CUCC/G_ANHUI-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEskFtG7MWVQxnUKuRKkLGSo%2FO6CZAJHwPFPgP2uDLMpD&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",山东卫视高清
+http://122.96.52.98:8006/JS_CUCC/G_SHANDONG-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEhzmA3bkY8uR2T6FfCfBDoiFQDG8TIJt2CZVMmGDJyl6&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",山东教育
+http://122.96.52.98:8006/JS_CUCC/G_SDETV.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEg6%2Bh5nlom5Ljf0wuj86QlA3CITGH3H4QrNyNYWLeTps&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",山西卫视
+http://122.96.52.98:8006/JS_CUCC/SXWS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEqApGEhHKVP0W7v5nfXU0gOh6T6Tk%2FxC%2FR7C%2FVai0Y0n&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",广东卫视超清-8M
+http://122.96.52.98:8006/JS_CUCC/G_GUANGDONG-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEi%2B9f1ioQT23DodmBN6xoZyFyF4UiSgYamv7VsmPOuOJ&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",广东卫视高清
+http://122.96.52.98:8006/JS_CUCC/GDWS-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEh8Yy3cOy6MW1YL04NuPMnWb81ufElMrCkVylhMcfT%2BR&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",广西卫视
+http://122.96.52.98:8006/JS_CUCC/GXWS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEgjdSNp9%2FQYtow8vyvwfhjSh6T6Tk%2FxC%2FR7C%2FVai0Y0n&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",康巴卫视
+http://122.96.52.98:8006/JS_CUCC/G_KANGBA.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjyVYKp1ipPlJzdAziGewvmx4woq%2BKfxLKpgAY1SY7bF&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",延边卫视
+http://122.96.52.98:8006/JS_CUCC/G_YANBIAN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEtfnNLUhqvr5DhrV6Ru5HyqxTZEnSNJCJ6fNvBQEArTZ&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",新疆卫视
+http://122.96.52.98:8006/JS_CUCC/G_XINJIANG.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEnwoM6X8D28QRog9H0tGRT4QaHAEACuZbe%2FR8zzHoaHM&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",江苏休闲体育
+http://122.96.52.98:8006/JS_CUCC/G_JSTY.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEoAQpkXItVA4eG3wN%2BSQc93El4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",江苏卫视高清
+http://122.96.52.98:8006/JS_CUCC/G_JIANGSU-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEu%2B73CN7TjP4aPry8BxkIZp4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",江苏城市
+http://122.96.52.98:8006/JS_CUCC/G_JSCS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtErf9B6OvkNf7eoPnVhcls1vEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",江苏影视
+http://122.96.52.98:8006/JS_CUCC/G_JSYS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEsbz4xIpXVtCFIMno2yuqVbEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",江苏教育
+http://122.96.52.98:8006/JS_CUCC/G_JSJY.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjsYt23pVNf2zqF2rhGnDDHEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",江苏新闻
+http://122.96.52.98:8006/JS_CUCC/G_JSGG.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEnaaipXQfT6mvlq1T4j6uU3El4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",江苏综艺
+http://122.96.52.98:8006/JS_CUCC/G_JSZY.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEncrSBfKQn4Q5ZoKMcKsr4jEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",江西卫视
+http://122.96.52.98:8006/JS_CUCC/JXWS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEs8TwUzD65tYkhvFWQxElCWh6T6Tk%2FxC%2FR7C%2FVai0Y0n&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",河北卫视高清
+http://122.96.52.98:8006/JS_CUCC/G_HEBEI-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEpEhkv8WidhUJbTEeV4mCMAQaHAEACuZbe%2FR8zzHoaHM&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",河南卫视
+http://122.96.52.98:8006/JS_CUCC/HENAN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEhCasPttfY3%2B4oaoGbC3RRzhCsZiWNVb%2B9ug3Ov%2B5E3U&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",浙江卫视高清
+http://122.96.52.98:8006/JS_CUCC/ZJWS-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEnEBbogY8aw6bJAEBjs4erib81ufElMrCkVylhMcfT%2BR&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",海南卫视
+http://122.96.52.98:8006/JS_CUCC/LYWS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEkeivJK3nCadzbUHoQEVeueh6T6Tk%2FxC%2FR7C%2FVai0Y0n&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",深圳卫视超清-8M
+http://122.96.52.98:8006/JS_CUCC/G_SHENZHEN-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEvZLFHKtISZ64EC8%2FM6myNwsKmCmtZP3IrDnQs4NTrMF&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",深圳卫视高清
+http://122.96.52.98:8006/JS_CUCC/SZWS-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEt59%2B3P81uH3rGTNS8Zy3Gab81ufElMrCkVylhMcfT%2BR&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",湖北卫视
+http://122.96.52.98:8006/JS_CUCC/G_HUBEI.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEk41tqIuBivJ2FHDlu%2FA6nWAbs%2ByF7b29hFRLV23f6Vj&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",湖北卫视超清-8M
+http://122.96.52.98:8006/JS_CUCC/G_HUBEI-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEhiwo1rxJM5kmI3wVOY8TOIQaHAEACuZbe%2FR8zzHoaHM&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",湖南卫视高清
+http://122.96.52.98:8006/JS_CUCC/HNWS-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEv%2FBvc4PvDgO7DYGtrmNF0Wb81ufElMrCkVylhMcfT%2BR&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",炫动卡通
+http://122.96.52.98:8006/JS_CUCC/G_XUANDONG.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtElHAdYz2UZrlFf6hIAWx9LlYXTUjY6TEKXN37EwEhDWj&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",甘肃卫视
+http://122.96.52.98:8006/JS_CUCC/G_GANSU.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjm6lyj63wOuif4yFIZD6C0T9hE%2Bnnruxo632KOPBAHY&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",苏州4K
+http://liveshowbak2.kan0512.com/ksz-norecord/csztv4k_4k.m3u8
+#EXTINF:-1 group-title="江苏联通·单播HLS",苏州文化生活3
+http://tylive.kan0512.com/norecord/norecord_csztv3.m3u8
+#EXTINF:-1 group-title="江苏联通·单播HLS",苏州新闻综合1
+http://tylive.kan0512.com/norecord/norecord_csztv1.m3u8
+#EXTINF:-1 group-title="江苏联通·单播HLS",苏州生活资讯5
+http://tylive.kan0512.com/norecord/norecord_csztv5.m3u8
+#EXTINF:-1 group-title="江苏联通·单播HLS",苏州社会经济2
+http://tylive.kan0512.com/norecord/norecord_csztv2.m3u8
+#EXTINF:-1 group-title="江苏联通·单播HLS",西藏卫视
+http://122.96.52.98:8006/JS_CUCC/G_XIZANG.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEi7BDz4Cp%2BWcu0LvdSIBpcCx4woq%2BKfxLKpgAY1SY7bF&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",贵州卫视
+http://122.96.52.98:8006/JS_CUCC/G_GUIZHOU-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjbowJTKP62EVqjfs1FFeyhRh8qf%2BgGyioJpkBVK226g&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",辽宁卫视高清
+http://122.96.52.98:8006/JS_CUCC/G_LIAONING-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEi6sZkgRoUiBEDwKyjhRsS%2BFQDG8TIJt2CZVMmGDJyl6&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",重庆卫视高清
+http://122.96.52.98:8006/JS_CUCC/G_CHONGQING-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEpFqHW6qVcpEGyFqe3ywDRylcT3GRWcrsYie743q87Gj&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",金鹰卡通
+http://122.96.52.98:8006/JS_CUCC/G_JINYING.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEhq0dyfDyv%2BvSb71EJmi%2FwuxTZEnSNJCJ6fNvBQEArTZ&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",陕西卫视
+http://122.96.52.98:8006/JS_CUCC/G_SHANXI.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEmKbK5tLVW0G3wgUCR3i35Kx4woq%2BKfxLKpgAY1SY7bF&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",青海卫视
+http://122.96.52.98:8006/JS_CUCC/G_QINGHAI.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEngXlTLAv49uuyHNr0mXufixTZEnSNJCJ6fNvBQEArTZ&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",黑龙江卫视超清-8M
+http://122.96.52.98:8006/JS_CUCC/G_HEILONGJIANG-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjIJG6TGS8K9nHRTabedgo5tE8skulJrPPJnh%2Bpgatn9&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·单播HLS",黑龙江卫视高清
+http://122.96.52.98:8006/JS_CUCC/HLJWS-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEuQYFtMskgEdx9i0%2F4S2ZWELxkknW%2BHqbwwyg1PzUQok&p=GITV&area=JS_CUCC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",世界地理
+rtsp://112.86.202.37:554/JSBC_iptv/C10000206@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",举案说法
+rtsp://112.86.202.37:554/JSBC_iptv/C10000077@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",体坛风云
+rtsp://112.86.202.37:554/JSBC_iptv/C10000081@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",先锋乒羽
+rtsp://112.86.202.37:554/JSBC_iptv/C10000159@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",全纪录
+rtsp://112.86.202.37:554/JSBC_iptv/C10000115@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",兵器科技
+rtsp://112.86.202.37:554/JSBC_iptv/C10000207@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",养生
+rtsp://112.86.202.37:554/JSBC_iptv/C10000084@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",北京纪实科教
+rtsp://112.86.202.37:554/JSBC_iptv/C10000193@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",华语片场
+rtsp://112.86.202.37:554/JSBC_iptv/C10000070@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",史海钩沉
+rtsp://112.86.202.37:554/JSBC_iptv/C10000079@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",央视怀旧剧场
+rtsp://112.86.202.37:554/JSBC_iptv/C10000210@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",央视精品
+rtsp://112.86.202.37:554/JSBC_iptv/C10000209@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",女性时尚
+rtsp://112.86.202.37:554/JSBC_iptv/C10000212@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",娱乐秀场
+rtsp://112.86.202.37:554/JSBC_iptv/C10000075@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",寰宇纪实
+rtsp://112.86.202.37:554/JSBC_iptv/C10000080@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",山东教育卫视
+rtsp://112.86.202.37:554/JSBC_iptv/C10000180@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",快乐垂钓
+rtsp://112.86.202.37:554/JSBC_iptv/C10000142@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",搏击俱乐部
+rtsp://112.86.202.37:554/JSBC_iptv/C10000116@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",时尚女人
+rtsp://112.86.202.37:554/JSBC_iptv/C10000083@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",江苏体育休闲
+rtsp://112.86.202.37:554/JSBC_iptv/C10000226@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",江苏公共新闻
+rtsp://112.86.202.37:554/JSBC_iptv/C10000229@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",游戏达人
+rtsp://112.86.202.37:554/JSBC_iptv/C10000082@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",湖南金鹰纪实
+rtsp://112.86.202.37:554/JSBC_iptv/C10000187@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",火爆片场
+rtsp://112.86.202.37:554/JSBC_iptv/C10000071@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",生活剧场
+rtsp://112.86.202.37:554/JSBC_iptv/C10000069@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",电视指南
+rtsp://112.86.202.37:554/JSBC_iptv/C10000203@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",直播间1
+rtsp://112.86.202.37:554/JSBC_iptv/C10000151@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",直播间2
+rtsp://112.86.202.37:554/JSBC_iptv/C10000152@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",看新闻吧
+rtsp://112.86.202.37:554/JSBC_iptv/C10000072@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",空中课堂
+rtsp://112.86.202.37:554/JSBC_iptv/C10000101@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",精彩推荐
+rtsp://112.86.202.37:554/JSBC_iptv/C10000118@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",茶
+rtsp://112.86.202.37:554/JSBC_iptv/C10000160@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",谈股论金
+rtsp://112.86.202.37:554/JSBC_iptv/C10000086@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",超炫动漫
+rtsp://112.86.202.37:554/JSBC_iptv/C10000074@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",辽宁游戏竞技
+rtsp://112.86.202.37:554/JSBC_iptv/C10000113@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",金庸武侠
+rtsp://112.86.202.37:554/JSBC_iptv/C10000068@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",铁血军事
+rtsp://112.86.202.37:554/JSBC_iptv/C10000073@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",随音听乐
+rtsp://112.86.202.37:554/JSBC_iptv/C10000076@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",风云剧场
+rtsp://112.86.202.37:554/JSBC_iptv/C10000208@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",风云足球
+rtsp://112.86.202.37:554/JSBC_iptv/C10000204@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",风云音乐
+rtsp://112.86.202.37:554/JSBC_iptv/C10000211@JSBC
+#EXTINF:-1 group-title="江苏联通·RTSP单播",高尔夫网球
+rtsp://112.86.202.37:554/JSBC_iptv/C10000205@JSBC
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",CGTN俄语
+rtp://239.8.1.70:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",东方财经
+rtp://239.8.1.81:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",中国天气
+rtp://239.8.1.80:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",中学生
+rtp://239.8.1.122:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",北京KAKU少儿
+rtp://239.8.1.88:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",武术世界
+rtp://239.8.1.68:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",江苏国际
+rtp://239.8.1.123:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",测试4K
+rtp://239.8.1.251:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",生活时尚
+rtp://239.8.1.84:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",睛彩广场舞
+rtp://239.8.1.91:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",睛彩竞技
+rtp://239.8.1.95:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",睛彩篮球
+rtp://239.8.1.90:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",睛彩青少
+rtp://239.8.1.89:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",财富天下
+rtp://239.8.1.119:5000
+#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",都市剧场
+rtp://239.8.1.85:5000
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CCTV-4K
+http://107.150.60.122/live/cctv4ka.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CCTV-4欧洲
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CCTV-4美洲
+https://cdnbarinas.tvzamora.com/cctv/index.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CCTV-电视指南
+http://107.150.60.122/live/dszn.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CCTV-高尔夫·网球
+http://107.150.60.122/live/gefwq.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN
+https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN Radio
+http://45.192.97.170:8880/play/1327.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN法语
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN纪录
+https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN英语
+https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN西语
+https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN阿语
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",CHC家庭影院
+http://110.40.170.5:8890/diai/live_iptv.php?id=51&token=sfjfd78tfk
+#EXTINF:-1 group-title="全国聚合·📺央视频道",央视台球
+http://192.151.150.154/live/ystq.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",央视文化精品
+http://107.150.60.122/live/ysjp.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",文物宝库
+http://45.192.97.170:8880/play/6295.m3u8
+#EXTINF:-1 group-title="全国聚合·📺央视频道",老故事
+http://112.27.5.218:9901/tsfile/live/1012_1.m3u8
+#EXTINF:-1 group-title="全国聚合·📡卫视频道",Anhui TV
+https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
+#EXTINF:-1 group-title="全国聚合·📡卫视频道",Hebei TV
+https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
+#EXTINF:-1 group-title="全国聚合·📡卫视频道",三沙卫视
+http://110.40.170.5:8890/diai/live_iptv.php?id=18&token=sfjfd78tfk
+#EXTINF:-1 group-title="全国聚合·📡卫视频道",凤凰卫视资讯台
+https://cdn.qd.je/163189/fhzx
+#EXTINF:-1 group-title="全国聚合·📡卫视频道",南方卫视
+http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 group-title="全国聚合·📡卫视频道",明珠台
+https://cdn6.cc.cd/163189/mzt
+#EXTINF:-1 group-title="全国聚合·📡卫视频道",星空卫视
+http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="全国聚合·📡卫视频道",海峡卫视
+https://10.fast.hidns.vip/163189/hxws/
+#EXTINF:-1 group-title="全国聚合·📡卫视频道",翡翠台
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 #EXTINF:-1 group-title="全国聚合·☘️上海频道",上海点掌财经
 https://volcanopull.aniu.tv/live/aniu2/index.m3u8
 #EXTINF:-1 group-title="全国聚合·☘️上海频道",上海第一财经
@@ -1429,58 +1777,6 @@ http://cdn5.163189.xyz/163189/lhxj
 http://cdn5.163189.xyz/163189/lhyp
 #EXTINF:-1 group-title="全国聚合·🌊港·澳·台",龙华经典
 https://8.fast.hidns.vip/163189/lhjd
-#EXTINF:-1 group-title="全国聚合·📡卫视频道",Anhui TV
-https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
-#EXTINF:-1 group-title="全国聚合·📡卫视频道",Hebei TV
-https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
-#EXTINF:-1 group-title="全国聚合·📡卫视频道",三沙卫视
-http://110.40.170.5:8890/diai/live_iptv.php?id=18&token=sfjfd78tfk
-#EXTINF:-1 group-title="全国聚合·📡卫视频道",凤凰卫视资讯台
-https://cdn.qd.je/163189/fhzx
-#EXTINF:-1 group-title="全国聚合·📡卫视频道",南方卫视
-http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 group-title="全国聚合·📡卫视频道",明珠台
-https://cdn6.cc.cd/163189/mzt
-#EXTINF:-1 group-title="全国聚合·📡卫视频道",星空卫视
-http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="全国聚合·📡卫视频道",海峡卫视
-https://10.fast.hidns.vip/163189/hxws/
-#EXTINF:-1 group-title="全国聚合·📡卫视频道",翡翠台
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CCTV-4K
-http://107.150.60.122/live/cctv4ka.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CCTV-4欧洲
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CCTV-4美洲
-https://cdnbarinas.tvzamora.com/cctv/index.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CCTV-电视指南
-http://107.150.60.122/live/dszn.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CCTV-高尔夫·网球
-http://107.150.60.122/live/gefwq.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN
-https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN Radio
-http://45.192.97.170:8880/play/1327.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN法语
-http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN纪录
-https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN英语
-https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN西语
-https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CGTN阿语
-http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",CHC家庭影院
-http://110.40.170.5:8890/diai/live_iptv.php?id=51&token=sfjfd78tfk
-#EXTINF:-1 group-title="全国聚合·📺央视频道",央视台球
-http://192.151.150.154/live/ystq.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",央视文化精品
-http://107.150.60.122/live/ysjp.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",文物宝库
-http://45.192.97.170:8880/play/6295.m3u8
-#EXTINF:-1 group-title="全国聚合·📺央视频道",老故事
-http://112.27.5.218:9901/tsfile/live/1012_1.m3u8
 #EXTINF:-1 group-title="全国聚合·🧩其他频道",2021《精选5首酒吧DJ舞曲》
 http://45.192.97.170:8880/play/6536.m3u8
 #EXTINF:-1 group-title="全国聚合·🧩其他频道",2021一夜火爆几首DJ舞曲
@@ -2043,299 +2339,3 @@ http://a.live.hnradio.com/yypd/radio120k_yypd.m3u8?auth_key=1588751172-0-0-d97b8
 http://tv.zimtv.cn/tv/player/api/huya.php?id=23865080
 #EXTINF:-1 group-title="全国聚合·🧩其他频道",龙飘飘《往事》
 http://45.192.97.170:8880/play/6522.m3u8
-#EXTINF:-1 group-title="江苏联通·RTSP单播",世界地理
-rtsp://112.86.202.37:554/JSBC_iptv/C10000206@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",举案说法
-rtsp://112.86.202.37:554/JSBC_iptv/C10000077@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",体坛风云
-rtsp://112.86.202.37:554/JSBC_iptv/C10000081@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",先锋乒羽
-rtsp://112.86.202.37:554/JSBC_iptv/C10000159@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",全纪录
-rtsp://112.86.202.37:554/JSBC_iptv/C10000115@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",兵器科技
-rtsp://112.86.202.37:554/JSBC_iptv/C10000207@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",养生
-rtsp://112.86.202.37:554/JSBC_iptv/C10000084@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",北京纪实科教
-rtsp://112.86.202.37:554/JSBC_iptv/C10000193@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",华语片场
-rtsp://112.86.202.37:554/JSBC_iptv/C10000070@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",史海钩沉
-rtsp://112.86.202.37:554/JSBC_iptv/C10000079@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",央视怀旧剧场
-rtsp://112.86.202.37:554/JSBC_iptv/C10000210@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",央视精品
-rtsp://112.86.202.37:554/JSBC_iptv/C10000209@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",女性时尚
-rtsp://112.86.202.37:554/JSBC_iptv/C10000212@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",娱乐秀场
-rtsp://112.86.202.37:554/JSBC_iptv/C10000075@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",寰宇纪实
-rtsp://112.86.202.37:554/JSBC_iptv/C10000080@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",山东教育卫视
-rtsp://112.86.202.37:554/JSBC_iptv/C10000180@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",快乐垂钓
-rtsp://112.86.202.37:554/JSBC_iptv/C10000142@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",搏击俱乐部
-rtsp://112.86.202.37:554/JSBC_iptv/C10000116@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",时尚女人
-rtsp://112.86.202.37:554/JSBC_iptv/C10000083@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",江苏体育休闲
-rtsp://112.86.202.37:554/JSBC_iptv/C10000226@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",江苏公共新闻
-rtsp://112.86.202.37:554/JSBC_iptv/C10000229@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",游戏达人
-rtsp://112.86.202.37:554/JSBC_iptv/C10000082@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",湖南金鹰纪实
-rtsp://112.86.202.37:554/JSBC_iptv/C10000187@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",火爆片场
-rtsp://112.86.202.37:554/JSBC_iptv/C10000071@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",生活剧场
-rtsp://112.86.202.37:554/JSBC_iptv/C10000069@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",电视指南
-rtsp://112.86.202.37:554/JSBC_iptv/C10000203@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",直播间1
-rtsp://112.86.202.37:554/JSBC_iptv/C10000151@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",直播间2
-rtsp://112.86.202.37:554/JSBC_iptv/C10000152@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",看新闻吧
-rtsp://112.86.202.37:554/JSBC_iptv/C10000072@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",空中课堂
-rtsp://112.86.202.37:554/JSBC_iptv/C10000101@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",精彩推荐
-rtsp://112.86.202.37:554/JSBC_iptv/C10000118@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",茶
-rtsp://112.86.202.37:554/JSBC_iptv/C10000160@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",谈股论金
-rtsp://112.86.202.37:554/JSBC_iptv/C10000086@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",超炫动漫
-rtsp://112.86.202.37:554/JSBC_iptv/C10000074@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",辽宁游戏竞技
-rtsp://112.86.202.37:554/JSBC_iptv/C10000113@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",金庸武侠
-rtsp://112.86.202.37:554/JSBC_iptv/C10000068@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",铁血军事
-rtsp://112.86.202.37:554/JSBC_iptv/C10000073@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",随音听乐
-rtsp://112.86.202.37:554/JSBC_iptv/C10000076@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",风云剧场
-rtsp://112.86.202.37:554/JSBC_iptv/C10000208@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",风云足球
-rtsp://112.86.202.37:554/JSBC_iptv/C10000204@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",风云音乐
-rtsp://112.86.202.37:554/JSBC_iptv/C10000211@JSBC
-#EXTINF:-1 group-title="江苏联通·RTSP单播",高尔夫网球
-rtsp://112.86.202.37:554/JSBC_iptv/C10000205@JSBC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-10超清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-10-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtErwM4PQmmUbDAbEG18NJ7ON4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-11高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-11-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEglwOR0THVROxuCQpsWEgp14LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-12高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-12-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEvskw9SxptiBzf0Vc8ipYKN4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-13超清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-13-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEkjL6a8QWp3FPxxMdEg8%2F3R4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-14高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-14-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEo3RDHuXMRWK8VyFam4v%2FtV4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-15高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-15-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEr2cMh1na7Xi9YCb22Tii5B4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-16高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-16-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEj7L5TMaaLEN8QSSnoeVsO94LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-17高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-17-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEvZuARt3SsS1lp07gslq8B54LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-1高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-1-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEkAFVn1RP2d2uoo%2Foo97iAsu0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-2高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-2-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjLjmqq5VFTNlTRTIYZuPFEu0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-3高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-3-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEgPYh7UYWZPIIdnB%2FiAqXWou0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-4高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-4-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEoaYUhARSOAZvaB4bPLfRG0u0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-5高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-5-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEozMH5mDAJP6SltbUTv3nN8u0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-6高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-6-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEuwxwaoCGJY2cCtI9leQXrQu0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-7高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-7-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEo%2FnZmofd%2BrCFtc8Q50vu3Au0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-8高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-8-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEsFjysg6lHm9n5%2FvwbWNDQ0u0HPDaI8IXtpvkDaFJ1bH&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV-9
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-9-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtElGagliwFIk%2BluGBbGdVUbc02fQ712gaPW1S8iZfrxPb&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV2财经频道
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-2-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEgwqdXJuN6bi6tfgWhbeDhs04ctvOE2aPjA%2F%2B%2BXXw1nH&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CCTV5+高清
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-5PLUS-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEp4x3ZVhpAE%2BHYVoOre4TusAXe%2BeZvUgolzXkq%2By75Rg&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CETV-1
-http://122.96.52.98:8006/JS_CUCC/G_CETV-1.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEv1o35%2BVkhqZg4WpI44LgYQLxkknW%2BHqbwwyg1PzUQok&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CETV-2
-http://122.96.52.98:8006/JS_CUCC/G_CETV-2.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEgWtscwZsLIeCX4lNPPVSa8LxkknW%2BHqbwwyg1PzUQok&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CETV-3
-http://122.96.52.98:8006/JS_CUCC/G_CETV-3.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEtKB43Jj647OcHilv0oxiEALxkknW%2BHqbwwyg1PzUQok&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CETV-4
-http://122.96.52.98:8006/JS_CUCC/G_CETV-4.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEiByI341AZF720jOgKAMqfALxkknW%2BHqbwwyg1PzUQok&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",CGTN新闻
-http://122.96.52.98:8006/JS_CUCC/G_CCTV-NEWS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEq%2FOFGGWwmuEqZCpNU2lpMI02fQ712gaPW1S8iZfrxPb&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",东南卫视
-http://122.96.52.98:8006/JS_CUCC/DNWS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEkRSpILeftJgnbffVmtM%2B%2F%2Bh6T6Tk%2FxC%2FR7C%2FVai0Y0n&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",东方卫视高清
-http://122.96.52.98:8006/JS_CUCC/DFWS-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEi8DhBjIbitRWnzDWibuAPGb81ufElMrCkVylhMcfT%2BR&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",云南卫视
-http://122.96.52.98:8006/JS_CUCC/G_YUNNAN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEulJCh%2BGH2so9fYg69UqP3yx4woq%2BKfxLKpgAY1SY7bF&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",优漫卡通
-http://122.96.52.98:8006/JS_CUCC/G_YOUMAN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEoaYG6bplRDRKBOwZRNifGgYUAl3uT6KyhhyA3GPqkYe&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",兵团卫视
-http://122.96.52.98:8006/JS_CUCC/G_BINGTUAN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEoU5XufNOd%2FprEwiDApHRL0QaHAEACuZbe%2FR8zzHoaHM&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",内蒙古卫视
-http://122.96.52.98:8006/JS_CUCC/G_NEIMENGGU.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEqOL8nNQ1S%2B6DijQQvjgUFFCUQh9FunMYS5q3FNcKI%2FK&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",农林卫视
-http://122.96.52.98:8006/JS_CUCC/G_NONGLIN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEt21yETOwT7WedB5bCb%2F85GxTZEnSNJCJ6fNvBQEArTZ&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",北京卫视高清
-http://122.96.52.98:8006/JS_CUCC/G_BEIJING-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEt6ptYCV0fCKRLa0se%2BHo4x4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",南京十八·生活
-http://122.96.52.98:8006/JS_CUCC/G_NJSB.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEqlM1l%2BeoFKI8wnHz%2FUgbsbEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",南京少儿
-http://122.96.52.98:8006/JS_CUCC/G_NJSE.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtErV9ZZLHPB2iNJDmdQ9xIhzEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",南京影视
-http://122.96.52.98:8006/JS_CUCC/G_NJYS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEryOYppBCaGCbwBoicbAMYfEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",南京教科
-http://122.96.52.98:8006/JS_CUCC/G_NJJK.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEiGqx7T0gmg2iKRDXWqfssbEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",南京文旅记录
-http://122.96.52.98:8006/JS_CUCC/G_NJYL.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjFqfQRndUrBSsUh%2BqRc5aPEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",南京新闻综合
-http://122.96.52.98:8006/JS_CUCC/G_NJXW.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEoMjcH0bdretQeGgwOgFK%2FnEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",卡酷少儿
-http://122.96.52.98:8006/JS_CUCC/G_KAKU.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEvCRWHH5zs7t0tvZkMZOkqLEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",厦门卫视
-http://122.96.52.98:8006/JS_CUCC/G_XIAMEN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEqpfNU%2Bas2DIpy9699kPhPmx4woq%2BKfxLKpgAY1SY7bF&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",吉林卫视
-http://122.96.52.98:8006/JS_CUCC/G_JILIN-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEnDt6k2ZFaQXrJv8xAOVlscQaHAEACuZbe%2FR8zzHoaHM&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",嘉佳卡通
-http://122.96.52.98:8006/JS_CUCC/G_JIAJIA.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjeasMvBuKP6GPZxFFWsFH4YUAl3uT6KyhhyA3GPqkYe&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",四川卫视高清
-http://122.96.52.98:8006/JS_CUCC/G_SICHUAN-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEn7XS3iuqo%2FInP87aBoeBPlRh8qf%2BgGyioJpkBVK226g&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",大湾区卫视
-http://122.96.52.98:8006/JS_CUCC/G_NANFANG.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEnrADI1KfDcYhI8IZ2lK6GuxTZEnSNJCJ6fNvBQEArTZ&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",天津卫视高清
-http://122.96.52.98:8006/JS_CUCC/G_TIANJIN-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEj0L6Dg1hhqIlpu3cjkIsD94LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",好享购物
-http://122.96.52.98:8006/JS_CUCC/G_HAOXIANG.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEoaZ3RBb4IpVIYdSjn1GrfxYXTUjY6TEKXN37EwEhDWj&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",宁夏卫视
-http://122.96.52.98:8006/JS_CUCC/G_NINGXIA.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEmJE4sSDPIaupwOnmeI8tXyxTZEnSNJCJ6fNvBQEArTZ&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",安多卫视
-http://122.96.52.98:8006/JS_CUCC/G_ANDUO.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEif3TMfb22ZNEVeWYwgICJsT9hE%2Bnnruxo632KOPBAHY&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",安徽卫视高清
-http://122.96.52.98:8006/JS_CUCC/G_ANHUI-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEskFtG7MWVQxnUKuRKkLGSo%2FO6CZAJHwPFPgP2uDLMpD&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",山东卫视高清
-http://122.96.52.98:8006/JS_CUCC/G_SHANDONG-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEhzmA3bkY8uR2T6FfCfBDoiFQDG8TIJt2CZVMmGDJyl6&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",山东教育
-http://122.96.52.98:8006/JS_CUCC/G_SDETV.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEg6%2Bh5nlom5Ljf0wuj86QlA3CITGH3H4QrNyNYWLeTps&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",山西卫视
-http://122.96.52.98:8006/JS_CUCC/SXWS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEqApGEhHKVP0W7v5nfXU0gOh6T6Tk%2FxC%2FR7C%2FVai0Y0n&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",广东卫视超清-8M
-http://122.96.52.98:8006/JS_CUCC/G_GUANGDONG-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEi%2B9f1ioQT23DodmBN6xoZyFyF4UiSgYamv7VsmPOuOJ&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",广东卫视高清
-http://122.96.52.98:8006/JS_CUCC/GDWS-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEh8Yy3cOy6MW1YL04NuPMnWb81ufElMrCkVylhMcfT%2BR&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",广西卫视
-http://122.96.52.98:8006/JS_CUCC/GXWS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEgjdSNp9%2FQYtow8vyvwfhjSh6T6Tk%2FxC%2FR7C%2FVai0Y0n&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",康巴卫视
-http://122.96.52.98:8006/JS_CUCC/G_KANGBA.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjyVYKp1ipPlJzdAziGewvmx4woq%2BKfxLKpgAY1SY7bF&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",延边卫视
-http://122.96.52.98:8006/JS_CUCC/G_YANBIAN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEtfnNLUhqvr5DhrV6Ru5HyqxTZEnSNJCJ6fNvBQEArTZ&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",新疆卫视
-http://122.96.52.98:8006/JS_CUCC/G_XINJIANG.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEnwoM6X8D28QRog9H0tGRT4QaHAEACuZbe%2FR8zzHoaHM&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",江苏休闲体育
-http://122.96.52.98:8006/JS_CUCC/G_JSTY.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEoAQpkXItVA4eG3wN%2BSQc93El4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",江苏卫视高清
-http://122.96.52.98:8006/JS_CUCC/G_JIANGSU-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEu%2B73CN7TjP4aPry8BxkIZp4LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",江苏城市
-http://122.96.52.98:8006/JS_CUCC/G_JSCS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtErf9B6OvkNf7eoPnVhcls1vEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",江苏影视
-http://122.96.52.98:8006/JS_CUCC/G_JSYS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEsbz4xIpXVtCFIMno2yuqVbEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",江苏教育
-http://122.96.52.98:8006/JS_CUCC/G_JSJY.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjsYt23pVNf2zqF2rhGnDDHEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",江苏新闻
-http://122.96.52.98:8006/JS_CUCC/G_JSGG.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEnaaipXQfT6mvlq1T4j6uU3El4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",江苏综艺
-http://122.96.52.98:8006/JS_CUCC/G_JSZY.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEncrSBfKQn4Q5ZoKMcKsr4jEl4iMNl0LfXN60kch0at8&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",江西卫视
-http://122.96.52.98:8006/JS_CUCC/JXWS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEs8TwUzD65tYkhvFWQxElCWh6T6Tk%2FxC%2FR7C%2FVai0Y0n&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",河北卫视高清
-http://122.96.52.98:8006/JS_CUCC/G_HEBEI-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEpEhkv8WidhUJbTEeV4mCMAQaHAEACuZbe%2FR8zzHoaHM&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",河南卫视
-http://122.96.52.98:8006/JS_CUCC/HENAN.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEhCasPttfY3%2B4oaoGbC3RRzhCsZiWNVb%2B9ug3Ov%2B5E3U&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",浙江卫视高清
-http://122.96.52.98:8006/JS_CUCC/ZJWS-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEnEBbogY8aw6bJAEBjs4erib81ufElMrCkVylhMcfT%2BR&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",海南卫视
-http://122.96.52.98:8006/JS_CUCC/LYWS.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEkeivJK3nCadzbUHoQEVeueh6T6Tk%2FxC%2FR7C%2FVai0Y0n&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",深圳卫视超清-8M
-http://122.96.52.98:8006/JS_CUCC/G_SHENZHEN-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEvZLFHKtISZ64EC8%2FM6myNwsKmCmtZP3IrDnQs4NTrMF&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",深圳卫视高清
-http://122.96.52.98:8006/JS_CUCC/SZWS-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEt59%2B3P81uH3rGTNS8Zy3Gab81ufElMrCkVylhMcfT%2BR&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",湖北卫视
-http://122.96.52.98:8006/JS_CUCC/G_HUBEI.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEk41tqIuBivJ2FHDlu%2FA6nWAbs%2ByF7b29hFRLV23f6Vj&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",湖北卫视超清-8M
-http://122.96.52.98:8006/JS_CUCC/G_HUBEI-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEhiwo1rxJM5kmI3wVOY8TOIQaHAEACuZbe%2FR8zzHoaHM&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",湖南卫视高清
-http://122.96.52.98:8006/JS_CUCC/HNWS-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEv%2FBvc4PvDgO7DYGtrmNF0Wb81ufElMrCkVylhMcfT%2BR&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",炫动卡通
-http://122.96.52.98:8006/JS_CUCC/G_XUANDONG.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtElHAdYz2UZrlFf6hIAWx9LlYXTUjY6TEKXN37EwEhDWj&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",甘肃卫视
-http://122.96.52.98:8006/JS_CUCC/G_GANSU.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjm6lyj63wOuif4yFIZD6C0T9hE%2Bnnruxo632KOPBAHY&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",苏州4K
-http://liveshowbak2.kan0512.com/ksz-norecord/csztv4k_4k.m3u8
-#EXTINF:-1 group-title="江苏联通·单播HLS",苏州文化生活3
-http://tylive.kan0512.com/norecord/norecord_csztv3.m3u8
-#EXTINF:-1 group-title="江苏联通·单播HLS",苏州新闻综合1
-http://tylive.kan0512.com/norecord/norecord_csztv1.m3u8
-#EXTINF:-1 group-title="江苏联通·单播HLS",苏州生活资讯5
-http://tylive.kan0512.com/norecord/norecord_csztv5.m3u8
-#EXTINF:-1 group-title="江苏联通·单播HLS",苏州社会经济2
-http://tylive.kan0512.com/norecord/norecord_csztv2.m3u8
-#EXTINF:-1 group-title="江苏联通·单播HLS",西藏卫视
-http://122.96.52.98:8006/JS_CUCC/G_XIZANG.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEi7BDz4Cp%2BWcu0LvdSIBpcCx4woq%2BKfxLKpgAY1SY7bF&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",贵州卫视
-http://122.96.52.98:8006/JS_CUCC/G_GUIZHOU-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjbowJTKP62EVqjfs1FFeyhRh8qf%2BgGyioJpkBVK226g&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",辽宁卫视高清
-http://122.96.52.98:8006/JS_CUCC/G_LIAONING-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEi6sZkgRoUiBEDwKyjhRsS%2BFQDG8TIJt2CZVMmGDJyl6&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",重庆卫视高清
-http://122.96.52.98:8006/JS_CUCC/G_CHONGQING-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEpFqHW6qVcpEGyFqe3ywDRylcT3GRWcrsYie743q87Gj&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",金鹰卡通
-http://122.96.52.98:8006/JS_CUCC/G_JINYING.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEhq0dyfDyv%2BvSb71EJmi%2FwuxTZEnSNJCJ6fNvBQEArTZ&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",陕西卫视
-http://122.96.52.98:8006/JS_CUCC/G_SHANXI.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEmKbK5tLVW0G3wgUCR3i35Kx4woq%2BKfxLKpgAY1SY7bF&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",青海卫视
-http://122.96.52.98:8006/JS_CUCC/G_QINGHAI.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEngXlTLAv49uuyHNr0mXufixTZEnSNJCJ6fNvBQEArTZ&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",黑龙江卫视超清-8M
-http://122.96.52.98:8006/JS_CUCC/G_HEILONGJIANG-CQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEjIJG6TGS8K9nHRTabedgo5tE8skulJrPPJnh%2Bpgatn9&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·单播HLS",黑龙江卫视高清
-http://122.96.52.98:8006/JS_CUCC/HLJWS-HD.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEuQYFtMskgEdx9i0%2F4S2ZWELxkknW%2BHqbwwyg1PzUQok&p=GITV&area=JS_CUCC
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",CGTN俄语
-rtp://239.8.1.70:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",东方财经
-rtp://239.8.1.81:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",中国天气
-rtp://239.8.1.80:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",中学生
-rtp://239.8.1.122:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",北京KAKU少儿
-rtp://239.8.1.88:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",武术世界
-rtp://239.8.1.68:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",江苏国际
-rtp://239.8.1.123:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",测试4K
-rtp://239.8.1.251:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",生活时尚
-rtp://239.8.1.84:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",睛彩广场舞
-rtp://239.8.1.91:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",睛彩竞技
-rtp://239.8.1.95:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",睛彩篮球
-rtp://239.8.1.90:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",睛彩青少
-rtp://239.8.1.89:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",财富天下
-rtp://239.8.1.119:5000
-#EXTINF:-1 group-title="江苏联通·组播(需udpxy)",都市剧场
-rtp://239.8.1.85:5000
