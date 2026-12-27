@@ -1516,7 +1516,7 @@ https://lunbo.ottiptv.cc/douyu/9817716
 #EXTINF:-1 tvg-chno="758" tvg-id="迁西综合" tvg-name="迁西综合" group-title="地方台·其他",迁西综合
 https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-chno="759" tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="https://live.fanmingming.com/tv/%E9%87%91%E8%89%B2%E5%AD%A6%E5%A0%82.png" group-title="地方台·其他",金色学堂
-http://39.77.160.41:4002/rtp/239.253.254.101:8000
+http://175.164.169.147:8188/rtp/232.0.0.133:1234
 #EXTINF:-1 tvg-chno="760" tvg-id="闯关东" tvg-name="闯关东" group-title="地方台·其他",闯关东
 http://173.208.234.146/live/lbchuangguandong.m3u8
 #EXTINF:-1 tvg-chno="761" tvg-id="雍正王朝" tvg-name="雍正王朝" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%9B%8D%E6%AD%A3%E7%8E%8B%E6%9C%9D.png" group-title="地方台·其他",雍正王朝
@@ -1582,11 +1582,11 @@ https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
 #EXTINF:-1 tvg-chno="791" tvg-id="港台电视35" tvg-name="港台电视35" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B8%AF%E5%8F%B0%E7%94%B5%E8%A7%8635.png" group-title="港澳台",港台电视35
 https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 #EXTINF:-1 tvg-chno="792" tvg-id="HOY76" tvg-name="HOY76" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/HOY76.png" group-title="港澳台",HOY76
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy76
 #EXTINF:-1 tvg-chno="793" tvg-id="HOY77" tvg-name="HOY77" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/HOY77.png" group-title="港澳台",HOY77
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
 #EXTINF:-1 tvg-chno="794" tvg-id="HOY78" tvg-name="HOY78" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/HOY78.png" group-title="港澳台",HOY78
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
 #EXTINF:-1 tvg-chno="795" tvg-id="TVBS" tvg-name="TVBS" tvg-logo="https://live.fanmingming.com/tv/TVBS.png" group-title="港澳台",TVBS
 https://hrtv.118138.xyz/hr/VFZCUw.m3u8
 #EXTINF:-1 tvg-chno="796" tvg-id="TVBS-Asia" tvg-name="TVBS-Asia" group-title="港澳台",TVBS-Asia
@@ -1600,7 +1600,7 @@ http://php.jdshipin.com/TVOD/iptv.php?id=tvbsh
 #EXTINF:-1 tvg-chno="800" tvg-id="TVB黄金翡翠台" tvg-name="TVB黄金翡翠台" group-title="港澳台",TVB黄金翡翠台
 http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 #EXTINF:-1 tvg-chno="801" tvg-id="ViuTVsix" tvg-name="ViuTVsix" group-title="港澳台",ViuTVsix
-http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
+http://70.39.201.210/gatt?id=gat%3A%3Aviutv6
 #EXTINF:-1 tvg-chno="802" tvg-id="凤凰卫视台" tvg-name="凤凰卫视台" group-title="港澳台",凤凰卫视台
 http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 #EXTINF:-1 tvg-chno="803" tvg-id="凤凰资讯台" tvg-name="凤凰资讯台" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF%E5%8F%B0.png" group-title="港澳台",凤凰资讯台
@@ -1756,7 +1756,7 @@ http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-chno="878" tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://live.fanmingming.com/tv/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="影视",CHC家庭影院
 http://120.238.84.45:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-chno="879" tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="https://live.fanmingming.com/tv/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="影视",CHC影迷电影
-http://39.77.160.41:4002/rtp/239.253.254.154:8000
+http://117.8.143.247:8834/rtp/225.1.1.214:5002
 #EXTINF:-1 tvg-chno="880" tvg-id="NewTV动作电影" tvg-name="NewTV动作电影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/NewTV%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="影视",NewTV动作电影
 https://iptv.catvod.com/live.php?id=NewTV%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1
 #EXTINF:-1 tvg-chno="881" tvg-id="NewTV黑莓电影" tvg-name="NewTV黑莓电影" group-title="影视",NewTV黑莓电影
@@ -1830,7 +1830,7 @@ http://192.151.150.154/live/fyzq.m3u8
 #EXTINF:-1 tvg-chno="915" tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-logo="https://live.fanmingming.com/tv/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png" group-title="体育",高尔夫网球
 http://192.151.150.154/live/gefwq.m3u8
 #EXTINF:-1 tvg-chno="916" tvg-id="魅力足球" tvg-name="魅力足球" tvg-logo="https://live.fanmingming.com/tv/%E9%AD%85%E5%8A%9B%E8%B6%B3%E7%90%83.png" group-title="体育",魅力足球
-http://39.77.160.41:4002/rtp/239.253.254.100:8000
+http://117.8.143.247:8834/rtp/225.1.1.137:5002
 #EXTINF:-1 tvg-chno="917" tvg-id="CGNT新闻" tvg-name="CGNT新闻" group-title="新闻",CGNT新闻
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 #EXTINF:-1 tvg-chno="918" tvg-id="Fox新闻" tvg-name="Fox新闻" group-title="新闻",Fox新闻
@@ -2658,11 +2658,11 @@ https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
 #EXTINF:-1 tvg-chno="1329" tvg-id="港台电视35" tvg-name="港台电视35" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B8%AF%E5%8F%B0%E7%94%B5%E8%A7%8635.png" group-title="源·香港台源",港台电视35
 https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 #EXTINF:-1 tvg-chno="1330" tvg-id="HOY76" tvg-name="HOY76" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/HOY76.png" group-title="源·香港台源",HOY76
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy76
 #EXTINF:-1 tvg-chno="1331" tvg-id="HOY77" tvg-name="HOY77" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/HOY77.png" group-title="源·香港台源",HOY77
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
 #EXTINF:-1 tvg-chno="1332" tvg-id="HOY78" tvg-name="HOY78" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/HOY78.png" group-title="源·香港台源",HOY78
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
 #EXTINF:-1 tvg-chno="1333" tvg-id="TVB娱乐新闻台" tvg-name="TVB娱乐新闻台" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/TVB%E5%A8%B1%E4%B9%90%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="源·香港台源",TVB娱乐新闻台
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 #EXTINF:-1 tvg-chno="1334" tvg-id="TVB生活台" tvg-name="TVB生活台" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/TVB%E7%94%9F%E6%B4%BB%E5%8F%B0.png" group-title="源·香港台源",TVB生活台
@@ -2670,7 +2670,7 @@ http://php.jdshipin.com/TVOD/iptv.php?id=tvbsh
 #EXTINF:-1 tvg-chno="1335" tvg-id="TVB黄金翡翠台" tvg-name="TVB黄金翡翠台" group-title="源·香港台源",TVB黄金翡翠台
 http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 #EXTINF:-1 tvg-chno="1336" tvg-id="ViuTVsix" tvg-name="ViuTVsix" group-title="源·香港台源",ViuTVsix
-http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
+http://70.39.201.210/gatt?id=gat%3A%3Aviutv6
 #EXTINF:-1 tvg-chno="1337" tvg-id="凤凰卫视台" tvg-name="凤凰卫视台" group-title="源·香港台源",凤凰卫视台
 http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 #EXTINF:-1 tvg-chno="1338" tvg-id="凤凰资讯台" tvg-name="凤凰资讯台" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF%E5%8F%B0.png" group-title="源·香港台源",凤凰资讯台
